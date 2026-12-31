@@ -21,9 +21,10 @@ One page for a roofer whose customers praise honest advice. It opens with "You m
 
 These are free samples, not client work. The businesses shown are not ChromaWave clients, and these are not their official websites.
 
-Is your business shown here and you'd rather it wasn't? Message me and I'll take the page down.
+Is your business shown here and you'd rather it wasn't? Email me and I'll take the page down.
 
 ## Contact
 
 **Md Rejaul Korim Sadi**, founder of ChromaWave Digital Solutions<br>
+[chromawavedigitalsolutions@gmail.com](mailto:chromawavedigitalsolutions@gmail.com)<br>
 [linkedin.com/in/rejaulkorimsadi](https://www.linkedin.com/in/rejaulkorimsadi)
