@@ -15,7 +15,7 @@ One page for a roofer whose customers praise honest advice. It opens with "You m
 
 - **Real details.** Your services, your area and your reviews, checked before they go on the page.
 - **Phone first.** Your number and a contact form are always easy to reach.
-- **Light and simple.** One HTML file, with no trackers and nothing to install.
+- **Light and fast.** No trackers and nothing to install.
 
 ## Please note
 
